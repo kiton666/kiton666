@@ -6,7 +6,7 @@
 
 ## 项目
 
-### [ContractGuard](https://github.com/kiton666/contractguard) · 合同条款审查 RAG
+### [ContractGuard](https://github.com/huilinpan/contractguard) · 合同条款审查 RAG
 
 `Python` `PyMuPDF` `BM25 + 向量` `Cross-Encoder` `FastAPI` `Docker`
 
@@ -14,9 +14,9 @@
 - 抽取式回答，整条条款引用 + 页码定位；检索不到 / 槽位不对 / 缺属性词时**三门槛拒答**，降低「有引用但答错」
 - 扫描件 OCR 专项 51 题单列；158 条 pytest + ruff + 评测门禁
 
-[代码](https://github.com/kiton666/contractguard) · [在线 Demo](https://contractguard-s4gf.onrender.com)
+[代码](https://github.com/huilinpan/contractguard) · [在线 Demo](https://contractguard-s4gf.onrender.com)
 
-### [ClaimFlow](https://github.com/kiton666/claimflow) · 企业费用报销审批 Agent
+### [ClaimFlow](https://github.com/huilinpan/claimflow) · 企业费用报销审批 Agent
 
 `Python` `FastAPI` `PostgreSQL / SQLite` `Redis + RQ` `Prometheus + Grafana`
 
@@ -24,7 +24,7 @@
 - 真实 `deepseek-chat` 500 条：**500/500**、参数正确率 **100%**、护栏拦截 **0**；80 条对抗集 **80/80**
 - 报告带 prompt / 数据集 SHA-256，可复现；138 条 pytest + CI 门禁
 
-[代码](https://github.com/kiton666/claimflow) · [在线 Demo](https://claimflow-tgd4.onrender.com/ui/)（账号 `u_emp` / `demo123`）
+[代码](https://github.com/huilinpan/claimflow) · [在线 Demo](https://claimflow-tgd4.onrender.com/ui/)（账号 `u_emp` / `demo123`）
 
 ## 技术栈
 
